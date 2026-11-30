@@ -3,344 +3,162 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Mohd Atif is open to Founder’s Office and Data Scientist roles, bringing research, execution, analytics and AI together.">
-  <meta property="og:title" content="Mohd Atif — Founder’s Office and Data Scientist">
-  <meta property="og:description" content="Founder’s Office meets Data Science: research, execution, analytics and AI.">
+  <meta name="theme-color" content="#f8f8f6">
+  <meta name="description" content="Mohd Atif works across founder's office, strategy, growth, operations, research, analytics and AI. IIT Madras graduate.">
+  <meta property="og:title" content="Mohd Atif — Founder’s Office, Strategy & Growth">
+  <meta property="og:description" content="Research, growth, operations and AI. Turning ambiguous business problems into clear decisions and execution.">
   <meta property="og:type" content="website">
-  <title>Mohd Atif — Founder’s Office and Data Scientist</title>
+  <title>Mohd Atif — Founder’s Office, Strategy & Growth</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root {
-      color-scheme: light;
-      --paper: #fff;
-      --ink: #111;
-      --body: #353535;
-      --muted: #656565;
-      --quiet: #747474;
-      --rule: #e3e3e3;
-      --accent: #dc4b55;
-      --sans: "Inter", "Arial", sans-serif;
-      --mono: "DM Mono", Consolas, monospace;
-      --max: 1100px;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-padding-top: 88px; }
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font: 400 15px/1.7 var(--sans);
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: inherit; text-decoration: none; }
-    a:hover { color: var(--accent); }
-    a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-    ::ction { background: #f4d9db; color: var(--ink); }
-    .wrap { width: min(var(--max), calc(100% - 56px)); margin-inline: auto; }
-    .mono, .eyebrow, .date, .tag, .fineprint { font-family: var(--mono); }
-    .eyebrow { margin: 0; color: var(--muted); font-size: .68rem; letter-spacing: .055em; text-transform: uppercase; }
-
-    .site-header { position: sticky; top: 0; z-index: 5; border-bottom: 1px solid var(--rule); background: rgba(255,255,255,.97); }
-    .nav-inner { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 25px; }
-    .brand { font-size: .82rem; font-weight: 700; letter-spacing: .045em; white-space: nowrap; }
-    .nav-links { display: flex; align-items: center; gap: clamp(17px, 2.4vw, 30px); color: #4b4b4b; font-size: .8rem; }
-    .nav-links a:hover { color: var(--accent); }
-    .mobile-nav { display: none; }
-
-    .hero { padding: 108px 0 57px; }
-    h1, h2, h3, p { margin-top: 0; }
-    h1 {
-      max-width: 1100px;
-      margin-bottom: 0;
-      font-size: clamp(3rem, 7.9vw, 5.85rem);
-      font-weight: 800;
-      letter-spacing: -.085em;
-      line-height: .98;
-      text-transform: uppercase;
-    }
-    .role-line { display: block; }
-    .role-join { margin-top: .04em; }
-    .role-join .join { display: inline-block; margin-right: .11em; color: var(--accent); font-weight: 500; }
-    .hero-credential { max-width: 690px; margin: 29px 0 0; color: var(--muted); font-size: 1rem; }
-    .social-links { display: flex; flex-wrap: wrap; gap: 8px 25px; margin-top: 27px; color: var(--body); font-size: .86rem; }
-    .social-links a { white-space: nowrap; }
-    .hero-intro { max-width: 750px; margin: 53px 0 0; color: var(--body); font-size: 1.05rem; line-height: 1.8; }
-    .hero-intro strong { color: var(--ink); font-weight: 600; }
-    .hero-paths { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 34px; border-block: 1px solid var(--rule); }
-    .hero-path { padding: 15px 22px 16px 0; }
-    .hero-path + .hero-path { padding-left: 22px; border-left: 1px solid var(--rule); }
-    .hero-path h2 { margin: 0; font-size: .91rem; font-weight: 700; letter-spacing: -.025em; }
-    .hero-path p { margin: 4px 0 0; color: var(--muted); font-size: .77rem; }
-
-    section { padding: 72px 0; border-top: 1px solid var(--rule); }
-    .section-heading { margin-bottom: 32px; font-size: clamp(1.75rem, 3.4vw, 2.55rem); font-weight: 700; letter-spacing: -.065em; line-height: 1.15; }
-    .section-intro { max-width: 700px; margin: -16px 0 30px; color: var(--muted); font-size: .95rem; }
-    .split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .split-column { padding: 0 34px; }
-    .split-column:first-child { padding-left: 0; }
-    .split-column + .split-column { border-left: 1px solid var(--rule); }
-    .split-column:last-child { padding-right: 0; }
-    .column-kicker { margin: 0 0 12px; color: var(--accent); font: 500 .65rem var(--mono); letter-spacing: .06em; text-transform: uppercase; }
-    .column-title { margin: 0; font-size: clamp(1.35rem, 2.2vw, 1.8rem); font-weight: 700; letter-spacing: -.05em; line-height: 1.2; }
-    .column-copy { margin: 13px 0 0; color: var(--body); font-size: .94rem; }
-    .list-label { margin: 25px 0 8px; color: var(--muted); font: 400 .63rem var(--mono); letter-spacing: .06em; text-transform: uppercase; }
-    .plain-list { margin: 0; padding: 0; list-style: none; }
-    .plain-list li { position: relative; padding: 8px 0 8px 17px; border-top: 1px solid var(--rule); color: var(--body); font-size: .87rem; }
-    .plain-list li::before { position: absolute; left: 0; color: var(--accent); content: "—"; }
-    .proof-line { margin: 20px 0 0; padding-top: 14px; border-top: 1px solid var(--rule); color: var(--muted); font-size: .8rem; }
-    .proof-line strong { color: var(--ink); font-weight: 600; }
-
-    .experience-column { display: grid; align-content: start; gap: 25px; }
-    .experience-item { padding-bottom: 20px; border-bottom: 1px solid var(--rule); }
-    .experience-item:last-child { padding-bottom: 0; border-bottom: 0; }
-    .experience-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 14px; align-items: baseline; }
-    .experience-item h3 { margin: 0; font-size: 1rem; font-weight: 700; letter-spacing: -.025em; }
-    .date { color: var(--muted); font-size: .61rem; }
-    .role { margin: 4px 0 8px; color: var(--muted); font-size: .82rem; }
-    .experience-item > p:last-child { margin: 0; color: var(--body); font-size: .86rem; }
-
-    .project-list { border-top: 1px solid var(--rule); }
-    .project-row { display: grid; grid-template-columns: minmax(170px, .65fr) minmax(0, 1.3fr) auto; gap: 20px; align-items: start; padding: 18px 0; border-bottom: 1px solid var(--rule); }
-    .project-row h3 { margin: 0; font-size: .96rem; font-weight: 700; letter-spacing: -.025em; }
-    .project-type { margin: 4px 0 0; color: var(--muted); font: 400 .59rem var(--mono); text-transform: uppercase; }
-    .project-row > p { margin: 0; color: var(--body); font-size: .84rem; }
-    .project-link { color: var(--ink); font-size: .78rem; white-space: nowrap; }
-    .project-link:hover { color: var(--accent); }
-    .project-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 38px; }
-    .project-group { min-width: 0; }
-    .project-group + .project-group { padding-left: 34px; border-left: 1px solid var(--rule); }
-    .project-group .column-kicker { margin-bottom: 18px; }
-    .project-group .project-row { grid-template-columns: 1fr auto; gap: 8px 16px; }
-    .project-group .project-row > p { grid-column: 1 / -1; }
-    .project-group .project-link { grid-column: 1 / -1; }
-
-    .impact-strip { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 28px; padding: 19px 0; border-block: 1px solid var(--rule); }
-    .impact-item { padding: 0 20px; border-left: 1px solid var(--rule); }
-    .impact-item:first-child { padding-left: 0; border-left: 0; }
-    .impact-item strong { display: block; font-size: clamp(1.6rem, 3vw, 2.25rem); font-weight: 700; letter-spacing: -.07em; line-height: 1.1; }
-    .impact-item span { display: block; margin-top: 4px; color: var(--muted); font-size: .76rem; }
-    .impact-note { margin: 11px 0 0; color: var(--muted); font-size: .72rem; }
-
-    .stack-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 38px; }
-    .stack-column + .stack-column { padding-left: 34px; border-left: 1px solid var(--rule); }
-    .stack-row { padding: 13px 0; border-top: 1px solid var(--rule); }
-    .stack-row strong { display: block; margin-bottom: 4px; font-size: .88rem; font-weight: 700; }
-    .stack-row span { color: var(--body); font-size: .82rem; }
-    .education-line { display: grid; grid-template-columns: minmax(170px, .65fr) minmax(0, 1.3fr); gap: 20px; padding: 17px 0; border-top: 1px solid var(--rule); }
-    .education-line:last-child { border-bottom: 1px solid var(--rule); }
-    .education-line strong { font-size: .91rem; }
-    .education-line span { color: var(--body); font-size: .86rem; }
-
-    section.contact-section { padding: 0; }
-    .contact { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 28px; padding: 40px 0 50px; border-top: 1px solid var(--rule); }
-    .contact h2 { max-width: 660px; margin: 10px 0 0; font-size: clamp(2.2rem, 5.5vw, 4rem); font-weight: 700; letter-spacing: -.075em; line-height: 1.06; }
-    .contact h2 span { color: var(--accent); }
-    .contact-links { display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: .85rem; }
-    .contact-links a { white-space: nowrap; }
-    footer { padding: 15px 0 25px; border-top: 1px solid var(--rule); color: var(--muted); font: 400 .59rem var(--mono); letter-spacing: .04em; }
-    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 18px; }
-
-    @media (max-width: 900px) {
-      .desktop-nav { display: none; }
-      .mobile-nav { position: relative; display: block; }
-      .mobile-nav summary { list-style: none; cursor: pointer; padding: 7px 10px; border: 1px solid var(--rule); font-size: .78rem; }
-      .mobile-nav summary::-webkit-details-marker { display: none; }
-      .mobile-menu { position: absolute; top: calc(100% + 8px); right: 0; z-index: 8; width: min(240px, calc(100vw - 36px)); display: grid; padding: 7px; border: 1px solid var(--rule); background: var(--paper); }
-      .mobile-menu a { padding: 9px; color: var(--body); font-size: .85rem; }
-    }
-    @media (max-width: 760px) {
-      .wrap { width: min(var(--max), calc(100% - 40px)); }
-      .nav-links { gap: 14px; font-size: .73rem; }
-      .hero { padding-top: 85px; }
-      .project-row { grid-template-columns: minmax(145px, .6fr) minmax(0, 1.2fr); }
-      .project-row .project-link { grid-column: 2; }
-    }
-    @media (max-width: 600px) {
-      .wrap { width: min(var(--max), calc(100% - 36px)); }
-      .nav-inner { min-height: 62px; }
-      .hero { padding: 67px 0 42px; }
-      h1 { font-size: clamp(2.55rem, 9.5vw, 3.75rem); letter-spacing: -.085em; line-height: 1.02; }
-      .hero-credential { margin-top: 19px; font-size: .87rem; }
-      .social-links { gap: 7px 19px; margin-top: 22px; font-size: .81rem; }
-      .hero-intro { margin-top: 39px; font-size: .96rem; }
-      .hero-meta { gap: 6px 16px; margin-top: 27px; }
-      section { padding: 54px 0; }
-      .section-heading { margin-bottom: 26px; font-size: 1.85rem; }
-      .section-intro { margin-top: -12px; font-size: .87rem; }
-      .split, .project-columns, .stack-columns { grid-template-columns: 1fr; }
-      .split-column, .split-column:first-child, .split-column:last-child { padding: 0; }
-      .split-column + .split-column { margin-top: 31px; padding-top: 28px; border-top: 1px solid var(--rule); border-left: 0; }
-      .column-title { font-size: 1.55rem; }
-      .column-copy { font-size: .9rem; }
-      .project-group + .project-group, .stack-column + .stack-column { margin-top: 31px; padding: 27px 0 0; border-top: 1px solid var(--rule); border-left: 0; }
-      .experience-column + .experience-column { margin-top: 32px; padding-top: 28px; border-top: 1px solid var(--rule); border-left: 0; }
-      .project-row, .project-group .project-row { grid-template-columns: 1fr auto; gap: 6px 12px; }
-      .project-row h3 { font-size: .9rem; }
-      .project-row > p, .project-group .project-row > p { grid-column: 1 / -1; font-size: .8rem; }
-      .project-row .project-link, .project-group .project-link { grid-column: 1 / -1; }
-      .impact-strip { grid-template-columns: repeat(2, 1fr); gap: 17px 0; }
-      .impact-item { padding: 0 12px; }
-      .impact-item:nth-child(odd) { padding-left: 0; border-left: 0; }
-      .impact-item strong { font-size: 1.9rem; }
-      .education-line { grid-template-columns: 1fr; gap: 3px; }
-      .contact { padding: 31px 0 38px; }
-      .contact-links { gap: 9px 17px; }
-      .footer-inner { flex-direction: column; }
-    }
+    :root{color-scheme:light;--paper:#f8f8f6;--white:#fff;--ink:#171816;--body:#3e403b;--muted:#73766e;--line:#dedfd9;--accent:#b7473e;--soft:#f0e9e5;--sans:'Manrope',Arial,sans-serif;--mono:'DM Mono',monospace;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--paper);color:var(--ink);font:400 15px/1.72 var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}::selection{background:#ead0ca;color:var(--ink)}.wrap{width:min(var(--max),calc(100% - 56px));margin-inline:auto}.mono,.eyebrow,.date,.tag,.fineprint{font-family:var(--mono)}
+    .site-header{position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line);background:rgba(248,248,246,.94);backdrop-filter:blur(12px)}.nav-inner{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{font-size:.8rem;font-weight:800;letter-spacing:.08em}.nav-links{display:flex;align-items:center;gap:clamp(16px,2.4vw,30px);font-size:.76rem;color:var(--body)}.mobile-nav{display:none}.mobile-nav summary{list-style:none;cursor:pointer;padding:7px 10px;border:1px solid var(--line);font-size:.78rem}.mobile-nav summary::-webkit-details-marker{display:none}.mobile-menu{position:absolute;right:0;top:calc(100% + 8px);z-index:12;width:min(240px,calc(100vw - 36px));display:grid;padding:8px;border:1px solid var(--line);background:var(--white)}.mobile-menu a{padding:9px;font-size:.85rem}
+    .hero{padding:105px 0 66px}.eyebrow{margin:0 0 18px;color:var(--accent);font-size:.67rem;letter-spacing:.1em;text-transform:uppercase}.hero-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(220px,.55fr);gap:60px;align-items:end}.hero h1{max-width:850px;margin:0;font-size:clamp(3.4rem,8vw,7.2rem);font-weight:800;letter-spacing:-.09em;line-height:.94}.hero h1 span{display:block}.hero h1 .accent{color:var(--accent)}.hero-lede{max-width:690px;margin:30px 0 0;color:var(--body);font-size:1.04rem;line-height:1.85}.hero-side{padding:18px 0 5px 22px;border-left:1px solid var(--line)}.hero-side strong{display:block;font-size:.9rem}.hero-side p{margin:7px 0 0;color:var(--muted);font-size:.8rem}.social-links{display:flex;flex-wrap:wrap;gap:9px 24px;margin-top:28px;font-size:.8rem}.social-links a{border-bottom:1px solid var(--line);padding-bottom:3px}.hero-statement{display:flex;align-items:center;gap:14px;margin-top:64px;padding:18px 0;border-block:1px solid var(--line);font-size:.79rem;color:var(--muted)}.hero-statement strong{color:var(--ink);font-weight:700}.hero-statement .dot{color:var(--accent)}
+    section{padding:76px 0;border-top:1px solid var(--line)}.section-top{display:grid;grid-template-columns:minmax(180px,.55fr) minmax(0,1fr);gap:45px;margin-bottom:34px}.section-kicker{margin:5px 0 0;color:var(--accent);font:500 .66rem var(--mono);letter-spacing:.08em;text-transform:uppercase}.section-heading{max-width:750px;margin:0;font-size:clamp(2rem,4vw,3.35rem);font-weight:800;letter-spacing:-.075em;line-height:1.08}.section-intro{max-width:690px;margin:15px 0 0;color:var(--muted);font-size:.9rem}.focus-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:0;border-block:1px solid var(--line)}.focus-main,.focus-support{padding:27px 30px 28px 0}.focus-support{padding:27px 0 28px 30px;border-left:1px solid var(--line)}.focus-main h3,.focus-support h3{margin:0;font-size:1.22rem;letter-spacing:-.04em}.focus-main p,.focus-support p{margin:11px 0 0;color:var(--body);font-size:.88rem}.focus-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 26px;margin:22px 0 0;padding:0;list-style:none}.focus-list li{padding:10px 0;border-top:1px solid var(--line);font-size:.82rem;color:var(--body)}.focus-list li:before{content:'↗';margin-right:9px;color:var(--accent)}.support-label{display:block;margin-top:18px;color:var(--muted);font:400 .62rem var(--mono);letter-spacing:.08em;text-transform:uppercase}.support-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}.tag{padding:6px 9px;border:1px solid var(--line);font-size:.64rem;color:var(--body)}
+    .experience-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px}.experience-column{min-width:0}.column-label{margin:0 0 20px;color:var(--accent);font:500 .66rem var(--mono);letter-spacing:.08em;text-transform:uppercase}.experience-item{padding:0 0 21px;margin-bottom:21px;border-bottom:1px solid var(--line)}.experience-item:last-child{margin-bottom:0}.experience-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 15px;align-items:baseline}.experience-item h3{margin:0;font-size:1rem;font-weight:800;letter-spacing:-.025em}.date{color:var(--muted);font-size:.61rem;white-space:nowrap}.role{margin:4px 0 8px;color:var(--muted);font-size:.78rem}.experience-item p:last-child{margin:0;color:var(--body);font-size:.84rem}.impact-strip{display:grid;grid-template-columns:repeat(4,1fr);margin-top:37px;padding:21px 0;border-block:1px solid var(--line)}.impact-item{padding:0 18px;border-left:1px solid var(--line)}.impact-item:first-child{padding-left:0;border-left:0}.impact-item strong{display:block;font-size:clamp(1.8rem,3vw,2.5rem);font-weight:800;letter-spacing:-.08em;line-height:1.1}.impact-item span{display:block;margin-top:6px;color:var(--muted);font-size:.73rem}.impact-note{margin:10px 0 0;color:var(--muted);font-size:.68rem}
+    .projects-intro{max-width:690px;margin:-12px 0 30px;color:var(--muted);font-size:.88rem}.project-group{margin-top:35px}.project-group:first-of-type{margin-top:0}.project-group-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding-bottom:12px;border-bottom:1px solid var(--ink)}.project-group-head h3{margin:0;font-size:1.02rem}.project-group-head span{color:var(--muted);font:400 .62rem var(--mono);letter-spacing:.06em;text-transform:uppercase}.project-row{display:grid;grid-template-columns:minmax(190px,.62fr) minmax(0,1.3fr) minmax(100px,.35fr);gap:22px;padding:20px 0;border-bottom:1px solid var(--line);align-items:start}.project-row h4{margin:0;font-size:.95rem;letter-spacing:-.025em}.project-type{margin:5px 0 0;color:var(--muted);font:400 .6rem var(--mono);text-transform:uppercase}.project-row p{margin:0;color:var(--body);font-size:.82rem}.project-links{display:flex;flex-direction:column;gap:7px;font-size:.73rem}.project-links a{width:max-content;border-bottom:1px solid var(--line)}.more-work{margin:18px 0 0;color:var(--muted);font-size:.78rem}.more-work a{color:var(--ink);border-bottom:1px solid var(--line)}
+    .toolkit-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:42px}.toolkit-column h3{margin:0 0 14px;font-size:1rem}.toolkit-item{padding:13px 0;border-top:1px solid var(--line)}.toolkit-item strong{display:block;font-size:.82rem}.toolkit-item span{display:block;margin-top:4px;color:var(--body);font-size:.8rem}.education-line{display:grid;grid-template-columns:minmax(200px,.55fr) minmax(0,1fr);gap:20px;padding:18px 0;border-block:1px solid var(--line)}.education-line strong{font-size:.9rem}.education-line span{color:var(--body);font-size:.84rem}.education-line small{display:block;color:var(--muted);font-size:.72rem}
+    .contact-section{padding:0;border-top:1px solid var(--line)}.contact{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:28px;padding:48px 0 55px}.contact h2{max-width:690px;margin:0;font-size:clamp(2.4rem,6vw,4.7rem);font-weight:800;letter-spacing:-.085em;line-height:1}.contact h2 span{color:var(--accent)}.contact-links{display:flex;flex-wrap:wrap;gap:10px 20px;font-size:.8rem}.contact-links a{border-bottom:1px solid var(--line)}footer{padding:15px 0 24px;border-top:1px solid var(--line);color:var(--muted);font:400 .6rem var(--mono);letter-spacing:.04em}.footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+    @media(max-width:900px){.desktop-nav{display:none}.mobile-nav{position:relative;display:block}.hero-grid{grid-template-columns:1fr;gap:28px}.hero-side{max-width:500px}.section-top{grid-template-columns:1fr;gap:10px}.section-kicker{margin:0}.project-row{grid-template-columns:minmax(150px,.65fr) minmax(0,1.35fr)}.project-links{grid-column:2;flex-direction:row;flex-wrap:wrap;gap:14px}}
+    @media(max-width:650px){.wrap{width:calc(100% - 38px)}.hero{padding:72px 0 45px}.hero h1{font-size:clamp(3.2rem,15vw,5.3rem)}.hero-lede{font-size:.94rem}.hero-statement{flex-wrap:wrap;gap:7px 11px;margin-top:42px}.hero-side{padding-left:16px}.social-links{gap:9px 17px}.section-top{margin-bottom:25px}section{padding:55px 0}.section-heading{font-size:2.1rem}.focus-grid,.experience-grid,.toolkit-grid{grid-template-columns:1fr;gap:0}.focus-main,.focus-support{padding:22px 0}.focus-support{border-left:0;border-top:1px solid var(--line)}.focus-list{grid-template-columns:1fr}.experience-column+.experience-column{margin-top:34px;padding-top:28px;border-top:1px solid var(--line)}.impact-strip{grid-template-columns:repeat(2,1fr);gap:18px 0}.impact-item{padding:0 12px}.impact-item:nth-child(odd){padding-left:0;border-left:0}.impact-item strong{font-size:2rem}.project-row{grid-template-columns:1fr;gap:9px}.project-links{grid-column:1;flex-direction:row}.project-group-head{align-items:start;flex-direction:column;gap:4px}.toolkit-column+.toolkit-column{margin-top:28px;padding-top:26px;border-top:1px solid var(--line)}.education-line{grid-template-columns:1fr;gap:4px}.contact{padding:35px 0 42px}.contact h2{font-size:2.8rem}.footer-inner{flex-direction:column}}
   </style>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap nav-inner">
-      <a class="brand" href="#about" aria-label="Mohd Atif, home">MOHD ATIF</a>
+      <a class="brand" href="#about" aria-label="Mohd Atif home">MOHD ATIF</a>
       <nav class="nav-links desktop-nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#focus">Focus</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#stack">Stack</a>
-        <a href="#contact">Contact</a>
+        <a href="#about">About</a><a href="#focus">What I do</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#toolkit">Toolkit</a><a href="#contact">Contact</a>
       </nav>
-      <details class="mobile-nav">
-        <summary>Menu</summary>
-        <nav class="mobile-menu" aria-label="Mobile navigation">
-          <a href="#about">About</a><a href="#focus">Focus</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#stack">Stack</a><a href="#contact">Contact</a>
-        </nav>
-      </details>
+      <details class="mobile-nav"><summary>Menu</summary><nav class="mobile-menu" aria-label="Mobile navigation"><a href="#about">About</a><a href="#focus">What I do</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#toolkit">Toolkit</a><a href="#contact">Contact</a></nav></details>
     </div>
   </header>
-
   <main>
-    <section class="hero" id="about" aria-labelledby="intro-title">
+    <section class="hero" id="about">
       <div class="wrap">
-        <h1 id="intro-title"><span class="role-line">Founder’s Office</span><span class="role-line role-join"><span class="join" aria-hidden="true">+</span>Data Scientist</span></h1>
-        <p class="hero-credential">Open to both roles · Research, execution, analytics & AI · IIT Madras · Lucknow, India</p>
-        <nav class="social-links" aria-label="Social links">
-          <a href="https://github.com/Atif0110" target="_blank" rel="noopener">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/mohd-atif01/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a href="mailto:mohdatif.tech@gmail.com">Email ↗</a>
-          <a href="assets/Mohd_Atif_Resume.pdf" target="_blank" rel="noopener">Résumé ↗</a>
-        </nav>
-        <p class="hero-intro">Hi, I’m Mohd Atif. I bring analytical depth and founder-facing ownership to the same work: using data science and AI to surface evidence, then helping teams turn open questions into research, growth experiments and useful systems.</p>
-        <div class="hero-paths" aria-label="Two areas of focus">
-          <div class="hero-path"><h2>Founder’s Office</h2><p>Research · prioritize · execute</p></div>
-          <div class="hero-path"><h2>Data Scientist</h2><p>Analyze · model · evaluate</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="focus" aria-labelledby="focus-title">
-      <div class="wrap">
-        <h2 class="section-heading" id="focus-title">Two ways to move work forward</h2>
-        <p class="section-intro">I bring analytical depth and practical ownership to the same problem. Each path has its own focus, with room for work that connects them.</p>
-        <div class="split">
-          <article class="split-column">
-            <p class="column-kicker">Founder’s Office</p>
-            <h3 class="column-title">Turn ambiguity into movement.</h3>
-            <p class="column-copy">I work across research, growth and operations to help early teams understand what matters and move from an open question to a clear next step.</p>
-            <p class="list-label">Areas of work</p>
-            <ul class="plain-list"><li>Market and competitor research with evidence trails</li><li>Growth experiments and customer acquisition</li><li>Operational automation and lightweight systems</li><li>Clear briefs, recommendations and follow-through</li></ul>
-            <p class="proof-line"><strong>Selected evidence:</strong> Mythos growth work · client automation · competitor research platform</p>
-          </article>
-          <article class="split-column">
-            <p class="column-kicker">Data Scientist</p>
-            <h3 class="column-title">Make decisions measurable.</h3>
-            <p class="column-copy">I investigate data, build and evaluate models, and turn results into systems that can inform real product or business decisions.</p>
-            <p class="list-label">Areas of work</p>
-            <ul class="plain-list"><li>Forecasting, model evaluation and time-aware validation</li><li>SQL analysis, experiments and data-quality checks</li><li>LLM applications, RAG and structured extraction</li><li>Tools that work beyond the notebook</li></ul>
-            <p class="proof-line"><strong>Selected evidence:</strong> Power Price Forecasting · TrustLayer · AI evaluation at Labelbox</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="experience" aria-labelledby="experience-title">
-      <div class="wrap">
-        <h2 class="section-heading" id="experience-title">Experience</h2>
-        <p class="section-intro">A mix of analytical work and founder-facing ownership, organized by the kind of problems I worked on.</p>
-        <div class="split">
-          <div class="split-column experience-column">
-            <p class="column-kicker">Founder’s Office</p>
-            <article class="experience-item"><div class="experience-top"><h3>Mythos</h3><span class="date">JUL–AUG 2026</span></div><p class="role">Growth & customer acquisition</p><p>Worked directly with the founder on growth and customer-acquisition experiments during an early scaling push.</p></article>
-            <article class="experience-item"><div class="experience-top"><h3>Independent freelance</h3><span class="date">2026</span></div><p class="role">Clients in the Netherlands & US</p><p>Delivered production websites and internal automation, including an n8n workflow to extract event details, flag uncertain fields and route results through review.</p></article>
+        <p class="eyebrow">Founder’s Office · Strategy · Operations · Growth</p>
+        <div class="hero-grid">
+          <div>
+            <h1>Make sense.<span class="accent">Make moves.</span></h1>
+            <p class="hero-lede">I work across research, strategy, growth and operations to help early-stage teams move from ambiguous questions to clear decisions and execution. I bring a data science and AI toolkit to the work, using it where it makes research sharper, processes faster and decisions more measurable.</p>
+            <nav class="social-links" aria-label="Professional links">
+              <a href="https://www.linkedin.com/in/mohd-atif01/" target="_blank" rel="noopener">LinkedIn ↗</a>
+              <a href="https://github.com/Atif0110" target="_blank" rel="noopener">GitHub ↗</a>
+              <a href="mailto:mohdatif.tech@gmail.com">Email ↗</a>
+              <a href="assets/Mohd_Atif_Resume.pdf" target="_blank" rel="noopener">Résumé ↗</a>
+            </nav>
           </div>
-          <div class="split-column experience-column">
-            <p class="column-kicker">Data Scientist</p>
-            <article class="experience-item"><div class="experience-top"><h3>Arabania Indo Arabic Restaurant</h3><span class="date">JUN 2024–MAY 2025</span></div><p class="role">Data Analyst Intern · Lucknow</p><p>Worked across sales and inventory data, forecasting, pricing tests and SQL reporting to connect analysis with purchasing and pricing decisions.</p></article>
-            <article class="experience-item"><div class="experience-top"><h3>Labelbox</h3><span class="date">2025–PRESENT</span></div><p class="role">Contract AI trainer & model evaluator</p><p>Training and evaluating a voice assistant, with attention to rubric quality and failure modes that aggregate scores can hide.</p></article>
-            <article class="experience-item"><div class="experience-top"><h3>RoboCurve · inspect robots</h3><span class="date">2026–PRESENT</span></div><p class="role">Open-source contributor</p><p>Contributing to a physical AI evaluation framework, including shell completion and environment diagnostics.</p></article>
+          <aside class="hero-side">
+            <strong>Mohd Atif</strong>
+            <p>IIT Madras · B.Sc. in Data Science and Applications</p>
+            <p>Lucknow, India · Open to Founder’s Office and strategy roles</p>
+            <p>Research, execution, analytics and AI</p>
+          </aside>
+        </div>
+        <div class="hero-statement"><strong>My approach</strong><span class="dot">●</span><span>Understand the problem</span><span class="dot">●</span><span>Find the signal</span><span class="dot">●</span><span>Build the next step</span></div>
+      </div>
+    </section>
+
+    <section id="focus">
+      <div class="wrap">
+        <div class="section-top"><p class="section-kicker">01 / What I do</p><div><h2 class="section-heading">A founder’s office mindset, backed by analytical depth.</h2><p class="section-intro">My primary interest is working close to founders and teams on high-priority business problems. Data, software and AI are tools I bring into that work, not the whole job description.</p></div></div>
+        <div class="focus-grid">
+          <article class="focus-main">
+            <h3>Founder’s Office, Strategy & Operations</h3>
+            <p>Work across the moving parts of an early-stage business: understand a problem, research the market or customer, structure the options, coordinate execution and build lightweight systems that keep work moving.</p>
+            <ul class="focus-list"><li>Market and competitor research</li><li>Growth strategy and customer acquisition</li><li>Strategic projects and execution follow-through</li><li>Business and operational problem-solving</li><li>Process improvement and workflow automation</li><li>Founder support, briefs and recommendations</li></ul>
+            <span class="support-label">Selected evidence</span>
+            <p>Founder-facing growth and fundraising support at Mythos · International client automation · AI competitor research platform · Business impact through restaurant analytics</p>
+          </article>
+          <article class="focus-support">
+            <h3>Data, AI & Technical Execution</h3>
+            <p>I use data science and engineering to support better decisions and build useful internal tools. This includes analysis, forecasting, experimentation, LLM workflows and backend applications.</p>
+            <span class="support-label">Where it adds value</span>
+            <div class="support-tags"><span class="tag">Business analytics</span><span class="tag">Forecasting</span><span class="tag">SQL</span><span class="tag">LLM workflows</span><span class="tag">RAG</span><span class="tag">Automation</span><span class="tag">Model evaluation</span><span class="tag">APIs</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-top"><p class="section-kicker">02 / Experience</p><div><h2 class="section-heading">Research, execution and measurable business outcomes.</h2><p class="section-intro">Experience across founder support, client delivery, business analytics, AI evaluation and open-source engineering.</p></div></div>
+        <div class="experience-grid">
+          <div class="experience-column">
+            <p class="column-label">Founder’s Office · Growth · Client Work</p>
+            <article class="experience-item"><div class="experience-top"><h3>Mythos</h3><span class="date">JUL 2026 – AUG 2026</span></div><p class="role">Growth and Fundraising Support · Contract · Remote</p><p>Worked directly with the founder on scaling, growth strategy and customer acquisition during an early scaling push. Also supported fundraising conversations by connecting the founder with VCs and funders.</p></article>
+            <article class="experience-item"><div class="experience-top"><h3>Independent Freelance</h3><span class="date">2026</span></div><p class="role">AI Automation and Web Developer · Netherlands and United States clients · Remote</p><p>Deliver production websites and internal workflow automation for international clients. Designed an n8n pipeline for a Rotterdam student events platform that turns partner Instagram posts into structured event listings using an RSS trigger, a vision-capable model, fixed JSON schema, confidence flags and deduplication. Results go to a reviewable document rather than a live table until extraction quality clears human review.</p></article>
+          </div>
+          <div class="experience-column">
+            <p class="column-label">Analytics · AI · Engineering</p>
+            <article class="experience-item"><div class="experience-top"><h3>Arabania Indo Arabic Restaurant</h3><span class="date">JUN 2024 – MAY 2025</span></div><p class="role">Data Scientist · Lucknow, India (Hybrid)</p><p>Built demand forecasting models across 100K+ inventory records for daily inventory planning, contributing to roughly 20% lower food waste and 12% lower procurement costs. Ran pricing experiments associated with a 15% gross margin improvement within two months, and automated SQL reporting to reduce manual reporting effort by around 40%.</p></article>
+            <article class="experience-item"><div class="experience-top"><h3>Labelbox</h3><span class="date">DEC 2025 – PRESENT</span></div><p class="role">Contract AI Trainer and Model Evaluator · Remote</p><p>Train and evaluate a voice assistant on Labelbox’s contractor platform, reviewing responses against detailed guidelines and flagging failure modes. Write evaluation rubrics that surface issues aggregate scores can hide, and apply them consistently across structured labeling and model evaluation tasks.</p></article>
+            <article class="experience-item"><div class="experience-top"><h3>RoboCurve · inspect robots</h3><span class="date">2026 – PRESENT</span></div><p class="role">Open Source Contributor · Remote</p><p>Contribute to inspect robots, an open-source evaluation framework for physical AI. Built a Bash and Zsh completion subcommand for the CLI using only the standard library, with unit tests and a changelog entry. Also added environment diagnostics to the doctor command to help debug setup issues.</p></article>
           </div>
         </div>
         <div class="impact-strip" aria-label="Reported outcomes from restaurant analytics work">
-          <div class="impact-item"><strong>100K+</strong><span>sales and inventory records</span></div>
+          <div class="impact-item"><strong>100K+</strong><span>inventory records analysed</span></div>
           <div class="impact-item"><strong>~20%</strong><span>lower food waste</span></div>
-          <div class="impact-item"><strong>12%</strong><span>lower procurement cost</span></div>
+          <div class="impact-item"><strong>12%</strong><span>lower procurement costs</span></div>
           <div class="impact-item"><strong>15%</strong><span>gross margin improvement</span></div>
         </div>
-        <p class="impact-note">Reported outcomes from restaurant analytics work.</p>
+        <p class="impact-note">Reported outcomes from the Arabania restaurant analytics work. Pricing change was associated with the margin improvement.</p>
       </div>
     </section>
 
-    <section id="projects" aria-labelledby="projects-title">
+    <section id="projects">
       <div class="wrap">
-        <h2 class="section-heading" id="projects-title">Projects</h2>
-        <p class="section-intro">Technical and operational work, grouped by the questions it helps answer.</p>
-        <div class="project-columns">
-          <div class="project-group">
-            <p class="column-kicker">Founder’s Office</p>
-            <article class="project-row"><div><h3>AI Competitor Research Platform</h3><p class="project-type">Market intelligence · shared work</p></div><p>Collects competitor information, validates findings against source evidence and produces a report that helps teams see what changed.</p><a class="project-link" href="https://ai-competitor-research-web.onrender.com/" target="_blank" rel="noopener">Live demo ↗</a><a class="project-link" href="https://github.com/Atif0110/AI-competitor-research" target="_blank" rel="noopener">Source code ↗</a></article>
-            <article class="project-row"><div><h3>OpenClaw</h3><p class="project-type">Operations automation</p></div><p>A local-first assistant for scheduling browser tasks, previewing actions and requiring approval before execution.</p><a class="project-link" href="https://github.com/Atif0110/openclaw-desktop-assistant" target="_blank" rel="noopener">Source code ↗</a></article>
-          </div>
-          <div class="project-group">
-            <p class="column-kicker">Data Scientist</p>
-            <article class="project-row"><div><h3>Power Price Forecasting</h3><p class="project-type">Applied machine learning</p></div><p>Day-ahead electricity price forecasts for Germany and Luxembourg, evaluated chronologically with attention to data quality.</p><a class="project-link" href="https://github.com/Atif0110/power-forecast-pipeline" target="_blank" rel="noopener">Source code ↗</a></article>
-            <article class="project-row"><div><h3>TrustLayer</h3><p class="project-type">AI infrastructure</p></div><p>An authorization layer that applies organisation-scoped policies to AI agent actions and can require human approval.</p><a class="project-link" href="https://github.com/Atif0110/TrustLayer" target="_blank" rel="noopener">Source code ↗</a></article>
-          </div>
+        <div class="section-top"><p class="section-kicker">03 / Selected work</p><div><h2 class="section-heading">Projects built to answer real questions and make work easier.</h2><p class="section-intro">A mix of business-facing research and automation tools, alongside technical projects that show how I work with data, AI and software.</p></div></div>
+        <div class="project-group">
+          <div class="project-group-head"><h3>Business Research & Operations</h3><span>Founder’s Office relevance</span></div>
+          <article class="project-row"><div><h4>AI Competitor Research Platform</h4><p class="project-type">Market intelligence · Research automation</p></div><p>Built a competitive intelligence pipeline that collects competitor information, validates structured observations against source evidence, stores provenance and produces run-scoped analysis and reports. Uses layered web collection through Firecrawl, Playwright and HTTP fallback, schema-validated extraction, retry handling, telemetry and RAG over stored research.</p><div class="project-links"><a href="https://ai-competitor-research-web.onrender.com/" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/Atif0110/AI-competitor-research" target="_blank" rel="noopener">Source code ↗</a></div></article>
+          <article class="project-row"><div><h4>OpenClaw</h4><p class="project-type">Operations automation · Browser agents</p></div><p>Built a local-first automation assistant that turns a natural-language task into a scheduled browser agent, with a preview and explicit approval step before anything runs. Routes between a local Ollama model and a hosted model depending on configuration, then runs approved agents through Playwright with local execution records.</p><div class="project-links"><a href="https://github.com/Atif0110/openclaw-desktop-assistant" target="_blank" rel="noopener">Source code ↗</a></div></article>
         </div>
-        <p class="proof-line"><strong>More work:</strong> <a href="https://github.com/Atif0110" target="_blank" rel="noopener">Browse all repositories on GitHub ↗</a></p>
+        <div class="project-group">
+          <div class="project-group-head"><h3>Data, AI & Systems</h3><span>Technical foundation</span></div>
+          <article class="project-row"><div><h4>Power Price Forecasting</h4><p class="project-type">Applied machine learning · Time series</p></div><p>Built a day-ahead electricity price forecasting pipeline for Germany and Luxembourg using XGBoost, with chronological evaluation and attention to data quality. The project achieved an MAE of 5.78 and a 74% improvement against the stated baseline.</p><div class="project-links"><a href="https://github.com/Atif0110/power-forecast-pipeline" target="_blank" rel="noopener">Source code ↗</a></div></article>
+          <article class="project-row"><div><h4>TrustLayer</h4><p class="project-type">AI infrastructure · Authorization</p></div><p>Built an authorization layer for AI-agent actions using FastAPI, PostgreSQL and React. Includes a default-deny, first-match policy engine, approval queue and append-only audit log, with Docker Compose and automated tests.</p><div class="project-links"><a href="https://github.com/Atif0110/TrustLayer" target="_blank" rel="noopener">Source code ↗</a></div></article>
+        </div>
+        <p class="more-work">More work and experiments: <a href="https://github.com/Atif0110" target="_blank" rel="noopener">Browse all repositories on GitHub ↗</a></p>
       </div>
     </section>
 
-    <section id="stack" aria-labelledby="stack-title">
+    <section id="toolkit">
       <div class="wrap">
-        <h2 class="section-heading" id="stack-title">Working toolkit</h2>
-        <div class="stack-columns">
-          <div class="stack-column">
-            <p class="column-kicker">Founder’s Office</p>
-            <div class="stack-row"><strong>Research</strong><span>Market landscapes, competitor analysis, evidence trails</span></div>
-            <div class="stack-row"><strong>Growth & operations</strong><span>Customer acquisition, experiments, workflow automation</span></div>
-            <div class="stack-row"><strong>Execution</strong><span>n8n, Playwright, clear briefs, recommendations and follow-through</span></div>
+        <div class="section-top"><p class="section-kicker">04 / Toolkit</p><div><h2 class="section-heading">Business first. Technology when it helps.</h2><p class="section-intro">The tools I use to research a problem, understand the numbers, automate repetitive work and build practical systems.</p></div></div>
+        <div class="toolkit-grid">
+          <div class="toolkit-column">
+            <h3>Strategy, Growth & Operations</h3>
+            <div class="toolkit-item"><strong>Research & decision support</strong><span>Market landscapes, competitor analysis, customer research, evidence trails, structured briefs and recommendations</span></div>
+            <div class="toolkit-item"><strong>Growth & commercial work</strong><span>Customer acquisition, growth experiments, pricing experiments, GTM research and fundraising support</span></div>
+            <div class="toolkit-item"><strong>Execution & systems</strong><span>Strategic projects, process improvement, operational reporting, n8n automation, Playwright and workflow design</span></div>
           </div>
-          <div class="stack-column">
-            <p class="column-kicker">Data Scientist</p>
-            <div class="stack-row"><strong>Analysis</strong><span>Python, SQL, pandas, NumPy, statistics, forecasting, experiments</span></div>
-            <div class="stack-row"><strong>AI systems</strong><span>RAG, structured extraction, LLM applications, model evaluation</span></div>
-            <div class="stack-row"><strong>Build</strong><span>FastAPI, Flask, PostgreSQL, Docker, React, Vue</span></div>
+          <div class="toolkit-column">
+            <h3>Data, AI & Engineering</h3>
+            <div class="toolkit-item"><strong>Analysis & modelling</strong><span>Python, SQL, pandas, NumPy, statistics, scikit-learn, statsmodels, XGBoost, forecasting, Power BI and Tableau</span></div>
+            <div class="toolkit-item"><strong>AI applications</strong><span>OpenAI, Anthropic, Groq, RAG, structured extraction, LLM applications and model evaluation</span></div>
+            <div class="toolkit-item"><strong>Building</strong><span>FastAPI, Flask, REST APIs, PostgreSQL, Docker, React, Streamlit, Flutter and GitHub Actions</span></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="education" aria-labelledby="education-title">
+    <section id="education">
       <div class="wrap">
-        <h2 class="section-heading" id="education-title">Education</h2>
-        <div class="education-line"><strong>Data Science and Applications</strong><span>Indian Institute of Technology, Madras</span></div>
+        <div class="section-top"><p class="section-kicker">05 / Education</p><div><h2 class="section-heading">A foundation in data science and applications.</h2></div></div>
+        <div class="education-line"><strong>B.Sc. in Data Science and Applications</strong><span>Indian Institute of Technology Madras<small>2022 – 2026</small></span></div>
       </div>
     </section>
 
-    <section id="contact" class="contact-section" aria-labelledby="contact-title">
+    <section id="contact" class="contact-section">
       <div class="wrap">
-        <div class="contact">
-          <div><p class="eyebrow">Contact</p><h2 id="contact-title">Let’s work on something <span>useful.</span></h2></div>
-          <nav class="contact-links" aria-label="Contact links"><a href="mailto:mohdatif.tech@gmail.com">Email ↗</a><a href="assets/Mohd_Atif_Resume.pdf" target="_blank" rel="noopener">Résumé ↗</a><a href="https://github.com/Atif0110" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/mohd-atif01/" target="_blank" rel="noopener">LinkedIn ↗</a></nav>
-        </div>
+        <div class="contact"><div><p class="eyebrow">Have a problem worth solving?</p><h2>Let’s turn it into <span>progress.</span></h2></div><nav class="contact-links" aria-label="Contact links"><a href="mailto:mohdatif.tech@gmail.com">Email ↗</a><a href="https://www.linkedin.com/in/mohd-atif01/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/Atif0110" target="_blank" rel="noopener">GitHub ↗</a><a href="assets/Mohd_Atif_Resume.pdf" target="_blank" rel="noopener">Résumé ↗</a></nav></div>
       </div>
     </section>
   </main>
-
-  <footer><div class="wrap footer-inner"><span>© 2026 MOHD ATIF</span><span>FOUNDER’S OFFICE + DATA SCIENCE</span><a href="#about">BACK TO TOP ↑</a></div></footer>
+  <footer><div class="wrap footer-inner"><span>© 2026 MOHD ATIF</span><span>FOUNDER’S OFFICE · STRATEGY · OPERATIONS · GROWTH</span><a href="#about">BACK TO TOP ↑</a></div></footer>
 </body>
 </html>
